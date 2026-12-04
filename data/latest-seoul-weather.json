@@ -1,19 +1,19 @@
 {
-  "updated_at_kst": "2026-12-04T06:30",
+  "updated_at_kst": "2026-12-04T20:00",
   "location": "Seoul",
   "current": {
-    "time": "2026-12-04T06:30",
+    "time": "2026-12-04T20:00",
     "interval": 900,
-    "temperature_2m": -0.0,
-    "apparent_temperature": -2.8,
+    "temperature_2m": 5.1,
+    "apparent_temperature": 3.0,
     "precipitation_probability": 0,
     "pm2_5": null,
     "pm10": null
   },
   "daily": {
     "date": "2026-12-04",
-    "temperature_2m_min": -0.2,
-    "temperature_2m_max": 9.8,
+    "temperature_2m_min": -0.3,
+    "temperature_2m_max": 9.6,
     "precipitation_probability_max": 0
   }
 }
